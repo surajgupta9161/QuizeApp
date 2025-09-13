@@ -1,0 +1,71 @@
+.Container h1 {
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+}
+
+.Container {
+    width: 640px;
+    margin: auto;
+    margin-top: 150px;
+    background-color: rgb(75, 82, 162);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 10px;
+    padding: 40px 50px;
+}
+
+.Container hr {
+    height: 2px;
+    border: none;
+    background-color: rgb(18, 11, 2);
+}
+
+.Container h2 {
+    font-size: 27px;
+    font-weight: 600;
+}
+
+.Container ul li {
+    display: flex;
+    align-items: center;
+    height: 50px;
+    padding-left: 15px;
+    border: 1px solid rgb(224, 228, 224);
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.Container button {
+    height: 55px;
+    width: 200px;
+    background-color: blue;
+    color: white;
+    font-size: 25px;
+    font-weight: 500px;
+    margin: auto;
+    border-radius: 8px;
+    cursor: pointer;
+
+}
+
+.Container button:disabled {
+    cursor: not-allowed;
+}
+
+.index {
+    margin: auto;
+
+}
+
+.Container .correct {
+    background-color: rgb(21, 242, 21);
+}
+
+.Container .wrong {
+    background-color: red;
+}
